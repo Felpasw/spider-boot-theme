@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#08090b" />
+    <title>Choose your side · Spider Boot</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="app.js" defer></script>
+  </head>
+  <body data-system="linux">
+    <header class="header">
+      <a class="brand" href="./" aria-label="Spider Boot, início"><span class="brand-symbol" aria-hidden="true">✳</span> SPIDER<span class="brand-light">BOOT</span></a>
+      <span class="preview-label"><span></span> PRÉVIA INTERATIVA</span>
+    </header>
+    <main>
+      <div class="heading">
+        <p class="eyebrow">DOIS MUNDOS. UMA ESCOLHA.</p>
+        <h1>Escolha seu <em>lado.</em></h1>
+      </div>
+      <div class="selector" role="group" aria-label="Escolha do sistema operacional">
+        <div class="mask-art" aria-hidden="true">
+          <img src="assets/mask-enhanced.png" alt="" class="mask base-mask" />
+          <img src="assets/mask-enhanced.png" alt="" class="mask active-mask" />
+          <div class="center-line"></div>
+        </div>
+        <button class="system linux selected" data-choice="linux" aria-pressed="true">
+          <span class="suit">BLACK SUIT</span>
+          <span class="system-name"><svg class="os-icon linux-icon" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="7" fill="#dedfe4"/>
+            <path fill="#09090b" d="M16 4c-4 0-6 3-6 7 0 3-3 6-3 10l1 2c-2 0-3 2-2 4 2 2 7 1 10 0 3 1 8 2 10 0 1-2 0-4-2-4l1-2c0-4-3-7-3-10 0-4-2-7-6-7z"/>
+            <ellipse cx="16" cy="20" rx="5" ry="6" fill="#dedfe4"/>
+            <path fill="#dedfe4" d="M12 11a2 2 0 0 1 4 0 2 2 0 0 1 4 0v2h-8zm1 4 3-2 3 2-3 2z"/>
+          </svg>Linux<span class="choice-arrow" aria-hidden="true">↗</span></span>
+          <span class="system-detail">Pop!_OS</span>
+          <span class="selection-mark"><span class="selection-dot"></span><span class="selection-text">SELECIONADO</span></span>
+        </button>
+        <button class="system windows" data-choice="windows" aria-pressed="false">
+          <span class="suit">RED SUIT</span>
+          <span class="system-name"><svg class="os-icon windows-icon" viewBox="0 0 32 32" aria-hidden="true">
+            <rect width="32" height="32" rx="7" fill="#17090c"/>
+            <path fill="#ff454f" d="M6 6h9v9H6zm11 0h9v9h-9zM6 17h9v9H6zm11 0h9v9h-9z"/>
+          </svg>Windows<span class="choice-arrow" aria-hidden="true">↗</span></span>
+          <span class="system-detail">Windows Boot Manager</span>
+          <span class="selection-mark"><span class="selection-dot"></span><span class="selection-text">SELECIONAR</span></span>
+        </button>
+      </div>
+      <div class="action-area">
+        <button id="launch" class="launch">Continuar com <span id="chosen-name">Linux</span><span aria-hidden="true">↗</span></button>
+        <p id="status" role="status" aria-live="polite">Escolha um lado para continuar.</p>
+      </div>
+    </main>
+    <footer>
+      <span class="footer-note">SEU SISTEMA. SEU UNIVERSO.</span>
+      <div class="keyboard-hints"><span><kbd>←</kbd><kbd>→</kbd> selecionar</span><span><kbd>enter</kbd> confirmar</span></div>
+      <span class="footer-note">CONCEITO DE TEMA / 01</span>
+    </footer>
+  </body>
+</html>
